@@ -127,18 +127,18 @@ show(plot)
 
 #Different types of markers
 
-- cross()
-- x()
-- diamond()
-- diamond_cross()
-- circle_x()
-- circle_cross()
-- triangle()
-- inverted_triangle()
-- square()
-- square_x()
-- square_cross()
-- asterisk()
+# - cross()
+# - x()
+# - diamond()
+# - diamond_cross()
+# - circle_x()
+# - circle_cross()
+# - triangle()
+# - inverted_triangle()
+# - square()
+# - square_x()
+# - square_cross()
+# - asterisk()
 
 
 #Adding labels to the plot
